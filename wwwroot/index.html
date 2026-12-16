@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Розумний збір ТПВ — мапа</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="/">
+      <span class="logo-mark">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/><path d="M10 11v5M14 11v5"/></svg>
+      </span>
+    <span class="name">Розумний збір ТПВ<small>Інформаційна система</small></span>
+  </a>
+  <nav class="nav" id="nav"></nav>
+  <div class="userbox" id="userbox"></div>
+</header>
+
+<main class="map-layout">
+  <aside class="sidebar">
+    <div class="stat big"><b id="binsTotal">—</b><span>сміттєвих баків у місті</span></div>
+
+    <h2>Найближчі баки</h2>
+    <p class="intro" id="nearestHint">Дозвольте доступ до геолокації, щоб побачити найближчі баки.</p>
+    <div class="field">
+      <label>Тип відходів <span class="muted">(можна обрати кілька)</span></label>
+      <div class="waste-chips" id="wasteChips"></div>
+    </div>
+    <div class="btn-col">
+      <button class="btn" id="nearestBtn">Знайти біля мене</button>
+    </div>
+    <div id="nearestBins" class="bin-list"></div>
+
+    <h2>Коли приїде сміттєвоз</h2>
+    <div class="field"><label for="binSelect">Оберіть бак (або натисніть майданчик на мапі)</label><select id="binSelect"></select></div>
+    <div class="info-box" id="binInfo">Бак не обрано</div>
+    <div class="btn-col">
+      <button class="btn" id="reportBtn" disabled>Повідомити: біля бака багато сміття</button>
+    </div>
+
+    <h2>Маршрут до бака</h2>
+    <div class="btn-col">
+      <button class="btn" id="pickStartBtn" disabled>Вказати початок на мапі</button>
+      <button class="btn" id="myPosBtn" disabled>Від мого місцезнаходження</button>
+      <select class="btn" id="travelMode"><option value="foot">Пішки</option><option value="driving">Автомобілем</option></select>
+      <button class="btn" id="clearRouteBtn" hidden>Прибрати маршрут</button>
+    </div>
+    <div class="info-box" id="routeInfo" hidden></div>
+
+    <h2>Контакти компанії</h2>
+    <div class="info-box" id="contacts"></div>
+    <div class="updated" id="updated"></div>
+  </aside>
+  <div id="map"></div>
+</main>
+
+<div class="modal-back" id="reportModal" hidden>
+  <form class="card modal" id="reportForm">
+    <h3>Багато сміття біля бака</h3>
+    <p class="muted" id="reportBin"></p>
+    <div class="field"><label for="reportText">Що сталося (необов'язково)</label><textarea id="reportText" rows="3" maxlength="300"></textarea></div>
+    <div class="error" id="reportError"></div>
+    <div class="modal-actions">
+      <button type="button" class="btn" id="reportCancel">Скасувати</button>
+      <button type="submit" class="btn btn-primary">Надіслати</button>
+    </div>
+  </form>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="/js/common.js"></script>
+<script src="/js/map.js"></script>
+</body>
+</html>

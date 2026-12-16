@@ -1,0 +1,1155 @@
+{
+  "Version": 1,
+  "Hash": "UptEk+A3Jw97n/5+tw5TWZCaNT/Ts+mHJRyTFR+3Lm4=",
+  "Source": "SmartWaste",
+  "BasePath": "_content/SmartWaste",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "SmartWaste\\wwwroot",
+      "Source": "SmartWaste",
+      "ContentRoot": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\",
+      "BasePath": "_content/SmartWaste",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\css\\style.css",
+      "SourceId": "SmartWaste",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\",
+      "BasePath": "_content/SmartWaste",
+      "RelativePath": "css/style#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "627iphd375",
+      "Integrity": "PiHMjoz+sQ4bgbFCbpkGIPGgGBT0r6Z3lMu7+hhmWGI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\style.css"
+    },
+    {
+      "Identity": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\index.html",
+      "SourceId": "SmartWaste",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\",
+      "BasePath": "_content/SmartWaste",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0irw9b7vh5",
+      "Integrity": "ODibh+9MsTMqSzFIQYCzDwCApbuq+Sam8WaXyeJv3oI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\admin.js",
+      "SourceId": "SmartWaste",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\",
+      "BasePath": "_content/SmartWaste",
+      "RelativePath": "js/admin#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "5pmabdwv4j",
+      "Integrity": "l28ojjUPh0z+oMzVIQ5IfdXGsRv835B3ybaD14HZJTU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\admin.js"
+    },
+    {
+      "Identity": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\common.js",
+      "SourceId": "SmartWaste",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\",
+      "BasePath": "_content/SmartWaste",
+      "RelativePath": "js/common#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "q5sl5smjrh",
+      "Integrity": "MknNuTorNgGJOtum44yT8Cm7LQeFngO2cMVQow638Xk=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\common.js"
+    },
+    {
+      "Identity": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\gmaps.js",
+      "SourceId": "SmartWaste",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\",
+      "BasePath": "_content/SmartWaste",
+      "RelativePath": "js/gmaps#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "m0hoabmrqc",
+      "Integrity": "2h1DJRQybWS0BZj50vFiwi+XxDvspv88nAhw25sp4ik=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\gmaps.js"
+    },
+    {
+      "Identity": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\map.js",
+      "SourceId": "SmartWaste",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\",
+      "BasePath": "_content/SmartWaste",
+      "RelativePath": "js/map#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "e31cpu3g5j",
+      "Integrity": "dk4VpDtlcCiYwCbSDQD5Y0F74t8E5+dFkE3jWkH0wRc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\map.js"
+    },
+    {
+      "Identity": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\osm.js",
+      "SourceId": "SmartWaste",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\",
+      "BasePath": "_content/SmartWaste",
+      "RelativePath": "js/osm#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "0v1lu6366m",
+      "Integrity": "VJ3Pou8z/rrX2UU74fCQZQ9WERicCWHMbgVdKGlowjQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\osm.js"
+    },
+    {
+      "Identity": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\staff.js",
+      "SourceId": "SmartWaste",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\",
+      "BasePath": "_content/SmartWaste",
+      "RelativePath": "js/staff#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "bvcq9ct5rq",
+      "Integrity": "pyyoOnO9U5x4W+q9LvGZYwgp/zYdoeGXJCwM11K3D08=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\staff.js"
+    },
+    {
+      "Identity": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\workers.js",
+      "SourceId": "SmartWaste",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\",
+      "BasePath": "_content/SmartWaste",
+      "RelativePath": "js/workers#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yhm7wiqsfq",
+      "Integrity": "prV2tdShT4hdpC5BJ4fJqje9dHkJO8wknzhtjSGwAEQ=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\workers.js"
+    },
+    {
+      "Identity": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\login.html",
+      "SourceId": "SmartWaste",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\",
+      "BasePath": "_content/SmartWaste",
+      "RelativePath": "login#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "jaxfchmdkg",
+      "Integrity": "tZmTfoCDB47LgnZ2poPb7Rqvi5emEz8385usKGNCYGU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\login.html"
+    },
+    {
+      "Identity": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\staff.html",
+      "SourceId": "SmartWaste",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\",
+      "BasePath": "_content/SmartWaste",
+      "RelativePath": "staff#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "t0jvqp6asw",
+      "Integrity": "DbDfeZjIWft5zkj5nbSeUNhWKxXiTaEOR5MhVgSufJo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\staff.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/style.627iphd375.css",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\css\\style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18378"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PiHMjoz+sQ4bgbFCbpkGIPGgGBT0r6Z3lMu7+hhmWGI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Dec 2026 16:46:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "627iphd375"
+        },
+        {
+          "Name": "label",
+          "Value": "css/style.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-PiHMjoz+sQ4bgbFCbpkGIPGgGBT0r6Z3lMu7+hhmWGI="
+        }
+      ]
+    },
+    {
+      "Route": "css/style.css",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\css\\style.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "18378"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"PiHMjoz+sQ4bgbFCbpkGIPGgGBT0r6Z3lMu7+hhmWGI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Dec 2026 16:46:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-PiHMjoz+sQ4bgbFCbpkGIPGgGBT0r6Z3lMu7+hhmWGI="
+        }
+      ]
+    },
+    {
+      "Route": "index.0irw9b7vh5.html",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4007"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ODibh+9MsTMqSzFIQYCzDwCApbuq+Sam8WaXyeJv3oI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 11 Dec 2026 19:18:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0irw9b7vh5"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ODibh+9MsTMqSzFIQYCzDwCApbuq+Sam8WaXyeJv3oI="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4007"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ODibh+9MsTMqSzFIQYCzDwCApbuq+Sam8WaXyeJv3oI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 11 Dec 2026 19:18:10 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ODibh+9MsTMqSzFIQYCzDwCApbuq+Sam8WaXyeJv3oI="
+        }
+      ]
+    },
+    {
+      "Route": "js/admin.5pmabdwv4j.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\admin.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9613"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"l28ojjUPh0z+oMzVIQ5IfdXGsRv835B3ybaD14HZJTU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Dec 2026 13:19:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "5pmabdwv4j"
+        },
+        {
+          "Name": "label",
+          "Value": "js/admin.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-l28ojjUPh0z+oMzVIQ5IfdXGsRv835B3ybaD14HZJTU="
+        }
+      ]
+    },
+    {
+      "Route": "js/admin.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\admin.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9613"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"l28ojjUPh0z+oMzVIQ5IfdXGsRv835B3ybaD14HZJTU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Dec 2026 13:19:16 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-l28ojjUPh0z+oMzVIQ5IfdXGsRv835B3ybaD14HZJTU="
+        }
+      ]
+    },
+    {
+      "Route": "js/common.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\common.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4168"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MknNuTorNgGJOtum44yT8Cm7LQeFngO2cMVQow638Xk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 11 Dec 2026 16:24:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-MknNuTorNgGJOtum44yT8Cm7LQeFngO2cMVQow638Xk="
+        }
+      ]
+    },
+    {
+      "Route": "js/common.q5sl5smjrh.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\common.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4168"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"MknNuTorNgGJOtum44yT8Cm7LQeFngO2cMVQow638Xk=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 11 Dec 2026 16:24:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "q5sl5smjrh"
+        },
+        {
+          "Name": "label",
+          "Value": "js/common.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-MknNuTorNgGJOtum44yT8Cm7LQeFngO2cMVQow638Xk="
+        }
+      ]
+    },
+    {
+      "Route": "js/gmaps.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\gmaps.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7802"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2h1DJRQybWS0BZj50vFiwi+XxDvspv88nAhw25sp4ik=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 11 Dec 2026 16:24:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-2h1DJRQybWS0BZj50vFiwi+XxDvspv88nAhw25sp4ik="
+        }
+      ]
+    },
+    {
+      "Route": "js/gmaps.m0hoabmrqc.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\gmaps.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "7802"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"2h1DJRQybWS0BZj50vFiwi+XxDvspv88nAhw25sp4ik=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 11 Dec 2026 16:24:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "m0hoabmrqc"
+        },
+        {
+          "Name": "label",
+          "Value": "js/gmaps.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-2h1DJRQybWS0BZj50vFiwi+XxDvspv88nAhw25sp4ik="
+        }
+      ]
+    },
+    {
+      "Route": "js/map.e31cpu3g5j.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\map.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "20665"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dk4VpDtlcCiYwCbSDQD5Y0F74t8E5+dFkE3jWkH0wRc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Dec 2026 10:23:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "e31cpu3g5j"
+        },
+        {
+          "Name": "label",
+          "Value": "js/map.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-dk4VpDtlcCiYwCbSDQD5Y0F74t8E5+dFkE3jWkH0wRc="
+        }
+      ]
+    },
+    {
+      "Route": "js/map.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\map.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "20665"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"dk4VpDtlcCiYwCbSDQD5Y0F74t8E5+dFkE3jWkH0wRc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Dec 2026 10:23:24 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-dk4VpDtlcCiYwCbSDQD5Y0F74t8E5+dFkE3jWkH0wRc="
+        }
+      ]
+    },
+    {
+      "Route": "js/osm.0v1lu6366m.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\osm.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "15682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VJ3Pou8z/rrX2UU74fCQZQ9WERicCWHMbgVdKGlowjQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 11 Dec 2026 16:27:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "0v1lu6366m"
+        },
+        {
+          "Name": "label",
+          "Value": "js/osm.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-VJ3Pou8z/rrX2UU74fCQZQ9WERicCWHMbgVdKGlowjQ="
+        }
+      ]
+    },
+    {
+      "Route": "js/osm.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\osm.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "15682"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"VJ3Pou8z/rrX2UU74fCQZQ9WERicCWHMbgVdKGlowjQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 11 Dec 2026 16:27:38 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-VJ3Pou8z/rrX2UU74fCQZQ9WERicCWHMbgVdKGlowjQ="
+        }
+      ]
+    },
+    {
+      "Route": "js/staff.bvcq9ct5rq.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\staff.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "29079"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pyyoOnO9U5x4W+q9LvGZYwgp/zYdoeGXJCwM11K3D08=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Dec 2026 16:46:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "bvcq9ct5rq"
+        },
+        {
+          "Name": "label",
+          "Value": "js/staff.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-pyyoOnO9U5x4W+q9LvGZYwgp/zYdoeGXJCwM11K3D08="
+        }
+      ]
+    },
+    {
+      "Route": "js/staff.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\staff.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "29079"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"pyyoOnO9U5x4W+q9LvGZYwgp/zYdoeGXJCwM11K3D08=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Dec 2026 16:46:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-pyyoOnO9U5x4W+q9LvGZYwgp/zYdoeGXJCwM11K3D08="
+        }
+      ]
+    },
+    {
+      "Route": "js/workers.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\workers.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9676"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"prV2tdShT4hdpC5BJ4fJqje9dHkJO8wknzhtjSGwAEQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 11 Dec 2026 16:26:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-prV2tdShT4hdpC5BJ4fJqje9dHkJO8wknzhtjSGwAEQ="
+        }
+      ]
+    },
+    {
+      "Route": "js/workers.yhm7wiqsfq.js",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\workers.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9676"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"prV2tdShT4hdpC5BJ4fJqje9dHkJO8wknzhtjSGwAEQ=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Fri, 11 Dec 2026 16:26:50 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yhm7wiqsfq"
+        },
+        {
+          "Name": "label",
+          "Value": "js/workers.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-prV2tdShT4hdpC5BJ4fJqje9dHkJO8wknzhtjSGwAEQ="
+        }
+      ]
+    },
+    {
+      "Route": "login.html",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2499"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tZmTfoCDB47LgnZ2poPb7Rqvi5emEz8385usKGNCYGU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Dec 2026 17:35:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-tZmTfoCDB47LgnZ2poPb7Rqvi5emEz8385usKGNCYGU="
+        }
+      ]
+    },
+    {
+      "Route": "login.jaxfchmdkg.html",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\login.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2499"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"tZmTfoCDB47LgnZ2poPb7Rqvi5emEz8385usKGNCYGU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Dec 2026 17:35:12 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "jaxfchmdkg"
+        },
+        {
+          "Name": "label",
+          "Value": "login.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-tZmTfoCDB47LgnZ2poPb7Rqvi5emEz8385usKGNCYGU="
+        }
+      ]
+    },
+    {
+      "Route": "staff.html",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\staff.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6538"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DbDfeZjIWft5zkj5nbSeUNhWKxXiTaEOR5MhVgSufJo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Dec 2026 13:31:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-DbDfeZjIWft5zkj5nbSeUNhWKxXiTaEOR5MhVgSufJo="
+        }
+      ]
+    },
+    {
+      "Route": "staff.t0jvqp6asw.html",
+      "AssetFile": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\staff.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6538"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"DbDfeZjIWft5zkj5nbSeUNhWKxXiTaEOR5MhVgSufJo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 13 Dec 2026 13:31:36 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "t0jvqp6asw"
+        },
+        {
+          "Name": "label",
+          "Value": "staff.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-DbDfeZjIWft5zkj5nbSeUNhWKxXiTaEOR5MhVgSufJo="
+        }
+      ]
+    }
+  ]
+}

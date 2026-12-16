@@ -1,0 +1,69 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\admin.js",
+      "PackagePath": "staticwebassets\\js\\admin.js"
+    },
+    {
+      "Id": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\common.js",
+      "PackagePath": "staticwebassets\\js\\common.js"
+    },
+    {
+      "Id": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\gmaps.js",
+      "PackagePath": "staticwebassets\\js\\gmaps.js"
+    },
+    {
+      "Id": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\map.js",
+      "PackagePath": "staticwebassets\\js\\map.js"
+    },
+    {
+      "Id": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\osm.js",
+      "PackagePath": "staticwebassets\\js\\osm.js"
+    },
+    {
+      "Id": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\staff.js",
+      "PackagePath": "staticwebassets\\js\\staff.js"
+    },
+    {
+      "Id": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\js\\workers.js",
+      "PackagePath": "staticwebassets\\js\\workers.js"
+    },
+    {
+      "Id": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\login.html",
+      "PackagePath": "staticwebassets\\login.html"
+    },
+    {
+      "Id": "C:\\Users\\Dell\\RiderProjects\\ТРПЗ\\SmartWaste\\wwwroot\\staff.html",
+      "PackagePath": "staticwebassets\\staff.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.SmartWaste.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.SmartWaste.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.SmartWaste.props",
+      "PackagePath": "build\\SmartWaste.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.SmartWaste.props",
+      "PackagePath": "buildMultiTargeting\\SmartWaste.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.SmartWaste.props",
+      "PackagePath": "buildTransitive\\SmartWaste.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
