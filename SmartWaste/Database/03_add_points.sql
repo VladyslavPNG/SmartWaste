@@ -1,0 +1,5 @@
+-- УВАГА: окрема міграція з WasteBins → Points не підтримується автоматично.
+-- Перестворіть базу:
+--   1) Database/01_create_db.sql
+--   2) Database/02_demo_data.sql
+-- Таблиця Points містить і баки (Kind=Bin), і депо/звалища (Kind=Depot|Dump).
