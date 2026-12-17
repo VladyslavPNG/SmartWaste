@@ -1,7 +1,5 @@
 namespace SmartWaste.Models;
 
-// Сутності відповідають таблицям SmartWasteDB (див. Database/01_create_db.sql)
-
 public class Role
 {
     public int RoleId { get; set; }
@@ -38,7 +36,6 @@ public class WorkSchedule
     public User User { get; set; } = null!;
 }
 
-/// <summary>Маршрутний лист: водій (+ вантажник), GPS, без сміттєвоза.</summary>
 public class Trip
 {
     public int TripId { get; set; }
@@ -56,15 +53,11 @@ public class Trip
     public decimal DistanceKm { get; set; }
 
     // --- підсумок рейсу (заповнюється при завершенні) ---
-    /// <summary>Скільки майданчиків реально вивезено.</summary>
     public int StopsVisited { get; set; }
-    /// <summary>Фактичний час рейсу, хв (FinishedAt − StartedAt).</summary>
     public decimal? DurationMin { get; set; }
-    /// <summary>Порівняння «об'їхати ВСІ майданчики»: скільки їх було, км і хв (фіксується на старті рейсу).</summary>
     public int? BaselineStops { get; set; }
     public decimal? BaselineKm { get; set; }
     public decimal? BaselineMin { get; set; }
-    /// <summary>Економія: BaselineKm − DistanceKm; BaselineMin − розрахунковий час фактичного рейсу.</summary>
     public decimal? SavedKm { get; set; }
     public decimal? SavedMin { get; set; }
 
@@ -93,7 +86,6 @@ public class TripStop
 public class BinReport
 {
     public int ReportId { get; set; }
-    /// <summary>PointId бака (Kind = Bin).</summary>
     public int BinId { get; set; }
     public string? Comment { get; set; }
     public DateTime CreatedAt { get; set; }
@@ -131,22 +123,14 @@ public class ContainerSite
 
     public Street Street { get; set; } = null!;
     public List<Point> Bins { get; set; } = new();
-
-    /// <summary>«вул. Соборна, 15». У колонку не відображається; для запитів до БД складайте рядок із Street.StreetName + ", " + Building.</summary>
+    
     public string Address => Street == null ? Building : $"{Street.StreetName}, {Building}";
 }
 
 
-
-
-/// <summary>
-/// Точка на мапі: бак (Bin), депо (Depot) або звалище (Dump).
-/// Для Depot/Dump використовуються лише PointId, Kind, Title, Latitude, Longitude, IsDefault, IsActive.
-/// </summary>
 public class Point
 {
     public int PointId { get; set; }
-    /// <summary>Bin | Depot | Dump</summary>
     public string Kind { get; set; } = "Bin";
     public int? SiteId { get; set; }
     public string? Title { get; set; }

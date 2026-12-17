@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SmartWaste")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5dc555223e774a1a41658d9d95b0a115e84c1b9c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+450d602c0605316c427f6f668d4b92f5ee4cb54f")]
 [assembly: System.Reflection.AssemblyProductAttribute("SmartWaste")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SmartWaste")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
